@@ -28,7 +28,8 @@
     function measure() { maxScroll = Math.max(1, document.documentElement.scrollHeight - innerHeight); }
 
     // ② 淡入（CSS 由這支 JS 注入；沒跑到這裡就完全不會隱藏內容）
-    var items = [].slice.call(document.querySelectorAll('[data-reveal]'));
+    //    若 GSAP 層已接手（window.__gsapFx，見 gsap-fx.js）就跳過，避免兩套動畫互搶
+    var items = window.__gsapFx ? [] : [].slice.call(document.querySelectorAll('[data-reveal]'));
     if (items.length) {
       var st = document.createElement('style');
       st.textContent =
