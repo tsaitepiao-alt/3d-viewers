@@ -8,12 +8,11 @@
  html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
    font-family:-apple-system,"PingFang TC","Heiti TC",sans-serif}
  #wrap{display:flex;height:100%}
- #stage{flex:1;position:relative;min-width:0}
- model-viewer{width:100%;height:100%;background:
+ #stage{flex:1;position:relative;min-width:0;display:flex;flex-direction:column}
+ model-viewer{width:100%;flex:1;min-height:0;background:
    radial-gradient(circle at 50% 35%,#22303c 0%,#121a21 60%,#0c1116 100%)}
- #hud{position:absolute;left:14px;top:12px;background:var(--panel);border:1px solid var(--line);
-   border-radius:12px;padding:11px 13px;font-size:13px;line-height:1.7;max-width:330px;
-   backdrop-filter:blur(6px)}
+ #hud{position:static;margin:10px 12px;background:var(--panel);border:1px solid var(--line);
+   border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.65;backdrop-filter:blur(6px)}
  #hud b{font-size:15px}
  #hud .k{color:#8fa6bb;font-size:12px}
  #side{width:360px;border-left:1px solid var(--line);overflow:auto;padding:16px 16px 40px;
@@ -36,9 +35,9 @@
  code{background:#16202a;padding:1px 5px;border-radius:5px;font-size:12px}
  @media(max-width:820px){
    #wrap{flex-direction:column}
-   #stage{flex:0 0 auto;height:56vh;min-height:0}
+   #stage{flex:0 0 auto;height:62vh;min-height:0}
    #side{flex:1 1 auto;width:auto;min-height:0;border-left:0;border-top:1px solid var(--line)}
-   #hud{left:8px;right:8px;top:8px;max-width:none;font-size:12px;padding:9px 11px}
+   #hud{margin:8px;font-size:12px;padding:8px 10px}
  }
 </style></head><body>
 <div id="wrap">
@@ -46,8 +45,8 @@
     <model-viewer id="mv" src="3D%E5%BB%BA%E6%A8%A1/assets/collar-rail/rail_assembly.glb"
       alt="嘉蘭三號滑軌快拆頸圈框" camera-controls auto-rotate
       rotation-per-second="18deg" shadow-intensity="0.85" exposure="1.05"
-      environment-image="neutral" camera-orbit="35deg 66deg 235mm"
-      min-camera-orbit="auto auto 45mm" max-camera-orbit="auto auto 420mm"></model-viewer>
+      environment-image="neutral" camera-orbit="32deg 64deg auto"
+      min-camera-orbit="auto auto 40mm" max-camera-orbit="auto auto 600mm"></model-viewer>
     <div id="hud">
       <b>嘉蘭三號・滑軌快拆</b><br>
       <span class="k">拖曳＝旋轉　雙指／滾輪＝縮放　右鍵＝平移</span>
@@ -96,8 +95,8 @@
 <script>
  const mv = document.getElementById('mv');
  const base = '3D%E5%BB%BA%E6%A8%A1/assets/collar-rail/';
- const ord = {rail_assembly:'35deg 66deg 235mm', rail_frame_a:'30deg 60deg 215mm',
-              rail_lug:'40deg 64deg 95mm'};
+ const ord = {rail_assembly:'32deg 64deg auto', rail_frame_a:'30deg 58deg auto',
+              rail_lug:'38deg 62deg auto'};
  document.querySelectorAll('.btns button[data-src]').forEach(b=>{
    b.onclick = () => {
      const k = b.dataset.src;
