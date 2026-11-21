@@ -1,0 +1,117 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>嘉蘭三號・滑軌快拆錶帶（頸圈框）</title>
+<script type="module" src="https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<style>
+ :root{--bg:#0f1418;--panel:rgba(14,20,26,.88);--line:#233040;--ink:#e8eef5;--dim:#9fb3c8}
+ *{box-sizing:border-box}
+ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
+   font-family:-apple-system,"PingFang TC","Heiti TC",sans-serif}
+ #wrap{display:flex;height:100%}
+ #stage{flex:1;position:relative;min-width:0}
+ model-viewer{width:100%;height:100%;background:
+   radial-gradient(circle at 50% 35%,#22303c 0%,#121a21 60%,#0c1116 100%)}
+ #hud{position:absolute;left:14px;top:12px;background:var(--panel);border:1px solid var(--line);
+   border-radius:12px;padding:11px 13px;font-size:13px;line-height:1.7;max-width:330px;
+   backdrop-filter:blur(6px)}
+ #hud b{font-size:15px}
+ #hud .k{color:#8fa6bb;font-size:12px}
+ #side{width:360px;border-left:1px solid var(--line);overflow:auto;padding:16px 16px 40px;
+   background:#0c1217;font-size:13.5px;line-height:1.8}
+ #side h2{font-size:15px;margin:18px 0 6px;color:#ffd479}
+ #side h2:first-child{margin-top:0}
+ #side p{margin:6px 0;color:#cdd8e3}
+ #side ul{margin:6px 0 6px 4px;padding-left:18px;color:#cdd8e3}
+ #side li{margin:3px 0}
+ .btns{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
+ .btns button{padding:7px 11px;border-radius:9px;border:1px solid #35485c;background:#1b2530;
+   color:#dce6f0;font-size:12.5px;cursor:pointer}
+ .btns button.on{background:#2b4a63;border-color:#4d7fa5}
+ .btns button:hover{background:#26364a}
+ table{width:100%;border-collapse:collapse;margin-top:8px;font-size:12.5px}
+ th,td{border:1px solid var(--line);padding:5px 7px;text-align:left;vertical-align:top}
+ th{background:#16202a;color:#ffd479;font-weight:600}
+ .warn{color:#ffb4a8}
+ img{width:100%;border-radius:10px;border:1px solid var(--line);margin-top:8px;background:#fff}
+ code{background:#16202a;padding:1px 5px;border-radius:5px;font-size:12px}
+ @media(max-width:820px){
+   #wrap{flex-direction:column}
+   #stage{flex:0 0 auto;height:56vh;min-height:0}
+   #side{flex:1 1 auto;width:auto;min-height:0;border-left:0;border-top:1px solid var(--line)}
+   #hud{left:8px;right:8px;top:8px;max-width:none;font-size:12px;padding:9px 11px}
+ }
+</style></head><body>
+<div id="wrap">
+  <div id="stage">
+    <model-viewer id="mv" src="3D%E5%BB%BA%E6%A8%A1/assets/collar-rail/rail_assembly.glb"
+      alt="嘉蘭三號滑軌快拆頸圈框" camera-controls auto-rotate
+      rotation-per-second="18deg" shadow-intensity="0.85" exposure="1.05"
+      environment-image="neutral" camera-orbit="35deg 66deg 235mm"
+      min-camera-orbit="auto auto 45mm" max-camera-orbit="auto auto 420mm"></model-viewer>
+    <div id="hud">
+      <b>嘉蘭三號・滑軌快拆</b><br>
+      <span class="k">拖曳＝旋轉　雙指／滾輪＝縮放　右鍵＝平移</span>
+      <div class="btns">
+        <button data-src="rail_assembly" class="on">整組（就位）</button>
+        <button data-src="rail_frame_a">只有框體</button>
+        <button data-src="rail_lug">只有舌片</button>
+        <button id="spin" class="on">⏸ 自動旋轉</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="side">
+    <h2>這個設計在做什麼</h2>
+    <p>把影片那套「<b>硬殼嵌合 ＋ 滑軌快拆</b>」搬到頸圈：模組照舊嵌進框裡，<b>織帶不再整條穿過背板</b>，
+       改成兩端各做一片滑軌舌片，推進去就固定、掀扳片就抽出來。換帶不用拆模組、不用重縫。</p>
+
+    <h2>機構分工（沿用原設計哲學）</h2>
+    <table>
+      <tr><th>受力</th><th>誰負責</th></tr>
+      <tr><td>側向／旋轉</td><td>框壁（機械擋）</td></tr>
+      <tr><td>往下</td><td>底部托台</td></tr>
+      <tr><td>織帶拉力</td><td>滑軌隧道上下壁 ＋ 卡榫方肩</td></tr>
+      <tr><td>對位手感</td><td>卡榫斜坡（推入自動卡住）</td></tr>
+      <tr><td>脫開</td><td>掀扳片；拉力過大時卡榫自己跳出（防勒頸）</td></tr>
+    </table>
+
+    <h2>關鍵尺寸</h2>
+    <ul>
+      <li>框體 92.5 × 44.5 × 13.0 mm（比原版厚 1.5、兩側各多 3 mm）</li>
+      <li>隧道 20.2 × 4.0 mm，單邊餘隙 0.2</li>
+      <li>舌片插入 12.3 mm；凹槽深 0.8、凸點垂 0.8 → 就位留 0.2</li>
+      <li>卡榫懸臂 6 × 8 × 1.5 mm，推入時抬 0.6 mm（PA12 應變約 2%）</li>
+      <li>織帶槽 20.8 寬，外側留肉 2.5 mm</li>
+    </ul>
+
+    <h2>剖面（Y=0）</h2>
+    <p>看得到隧道、往下垂的卡榫凸點、舌片頂面的凹槽怎麼互相咬住。</p>
+    <img src="3D%E5%BB%BA%E6%A8%A1/assets/collar-rail/rail_section.png" alt="剖面">
+
+    <h2>還沒驗證</h2>
+    <p class="warn">卡榫的保持力（拉力實測）沒做、沒打樣、沒有貓實戴。
+       照原專案紅線：磁鐵仍全包、沒有可拆小件；建議 <b>SLS PA12</b>（PETG 可，PLA 卡榫會脆）。</p>
+  </div>
+</div>
+<script>
+ const mv = document.getElementById('mv');
+ const base = '3D%E5%BB%BA%E6%A8%A1/assets/collar-rail/';
+ const ord = {rail_assembly:'35deg 66deg 235mm', rail_frame_a:'30deg 60deg 215mm',
+              rail_lug:'40deg 64deg 95mm'};
+ document.querySelectorAll('.btns button[data-src]').forEach(b=>{
+   b.onclick = () => {
+     const k = b.dataset.src;
+     mv.setAttribute('src', base + k + '.glb');
+     mv.setAttribute('camera-orbit', ord[k]);
+     document.querySelectorAll('.btns button[data-src]').forEach(x=>x.classList.remove('on'));
+     b.classList.add('on');
+   };
+ });
+ const spin = document.getElementById('spin');
+ spin.onclick = () => {
+   const on = mv.hasAttribute('auto-rotate');
+   if (on) { mv.removeAttribute('auto-rotate'); spin.classList.remove('on'); spin.textContent='▶ 自動旋轉'; }
+   else { mv.setAttribute('auto-rotate',''); spin.classList.add('on'); spin.textContent='⏸ 自動旋轉'; }
+ };
+</script>
+</body></html>
